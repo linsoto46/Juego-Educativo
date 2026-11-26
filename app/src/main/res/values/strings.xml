@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Misión Digital 3D</string>
+    <string name="app_subtitle">Aprende y Emprende</string>
+    <string name="company_name">MiniCode Developers</string>
+    <string name="btn_play">JUGAR</string>
+    <string name="btn_missions">MISIONES</string>
+    <string name="btn_instructions">INSTRUCCIONES</string>
+    <string name="btn_interact">INTERACTUAR</string>
+    <string name="btn_jump">SALTAR</string>
+    <string name="btn_pause">PAUSA</string>
+    <string name="btn_continue">CONTINUAR</string>
+    <string name="btn_back">VOLVER</string>
+</resources>

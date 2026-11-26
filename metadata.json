@@ -1,0 +1,6 @@
+{
+  "name": "Misión Digital 3D: Aprende y Emprende",
+  "description": "Videojuego educativo 3D Low Poly de MiniCode Developers sobre páginas web, tiendas virtuales, apps móviles, hosting y software personalizado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
